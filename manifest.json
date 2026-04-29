@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Typebar - Fixed Composer",
+  "short_name": "Typebar",
+  "version": "0.1.0",
+  "description": "Keep the native composer fixed near the bottom while using long AI chat threads.",
+  "icons": {
+    "16": "icon.png",
+    "32": "icon.png",
+    "48": "icon.png",
+    "128": "icon.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chatgpt.com/*",
+        "https://chat.openai.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
